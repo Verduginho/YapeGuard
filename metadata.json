@@ -1,0 +1,6 @@
+{
+  "name": "YapeGuard Pro",
+  "description": "Sistema fintech anti-estafas y monitor en tiempo real de pagos Yape para negocios con alerta por altavoz, arquitectura anti-inactividad de 6 capas y sincronización Supabase Realtime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

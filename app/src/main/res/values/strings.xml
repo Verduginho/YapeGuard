@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">YapeGuard Pro</string>
+    <string name="listener_service_label">YapeGuard Pro - Monitor de Pagos</string>
+    <string name="keep_alive_channel_name">Escudo Anti-Inactividad YapeGuard</string>
+    <string name="keep_alive_channel_desc">Mantiene activo el monitor de notificaciones Yape y la conexión Realtime</string>
+    <string name="keep_alive_notification_title">YapeGuard Pro Activo</string>
+    <string name="keep_alive_notification_text">Escuchando pagos en tiempo real con protección anti-Doze</string>
+</resources>
